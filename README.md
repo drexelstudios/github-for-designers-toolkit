@@ -1,0 +1,29 @@
+# GitHub for Designers: Toolkit
+
+Everything from the IxDF Master Class "GitHub for Designers: How to Review What Your AI Agent Builds" by Rafael Hernandez, ready to use on your own projects.
+
+![Three places your work lives: working files, local history and GitHub, connected by commit, push and pull](images/three-places.png)
+
+## What's inside
+
+| File | Use it when |
+|---|---|
+| [Your first loop](first-loop.md) | You want to practice the habit loop once on a project where nothing can break. Start here. |
+| [Cheat sheet](cheat-sheet.md) | You need the vocabulary, the habit loop or the five commands on one page. |
+| [Guardrail setup checklist](guardrail-setup-checklist.md) | You're starting a real project and want main protected and secrets kept out. |
+| [Agent Git rules](CLAUDE-git-rules.md) | You want your AI agent to know what it always does, asks first and never does. |
+| [Three places diagram](images/three-places.png) | You want the mental model on a wall or a slide. An [SVG version](images/three-places.svg) is included. |
+
+## The habit loop
+
+**pull → branch → let the agent work → commit each change → push → open PR → read the diff → merge**
+
+You don't need to memorize commands. Describe the outcome to your agent, read what it's about to run and read the diff before you merge.
+
+## Where to begin
+
+1. Run [Your first loop](first-loop.md) once.
+2. Set up the [guardrails](guardrail-setup-checklist.md) on your real project.
+3. Keep the [cheat sheet](cheat-sheet.md) open for your next few sessions.
+
+Feel free to copy any of these files into your own projects.

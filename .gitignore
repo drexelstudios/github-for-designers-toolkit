@@ -1,0 +1,8 @@
+# Credentials and configuration
+.env
+.env.*
+*.pem
+*.key
+
+# Operating system noise
+.DS_Store

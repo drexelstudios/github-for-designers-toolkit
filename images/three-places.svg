@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 760" width="1600" height="760" role="img" aria-labelledby="t d">
+  <title id="t">Three places your work lives</title>
+  <desc id="d">Working files go to local history with commit. Local history goes to GitHub with push. GitHub comes back to working files with pull.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="22" markerHeight="22" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M1,1 L11,6 L1,11 z" fill="#1F2328"/>
+    </marker>
+    <style>
+      text { font-family: Inter, "Helvetica Neue", Arial, sans-serif; fill: #1F2328; }
+      .title { font-size: 40px; font-weight: 700; }
+      .box-title { font-size: 34px; font-weight: 700; letter-spacing: 1px; }
+      .box-body { font-size: 26px; fill: #59636E; }
+      .verb { font-size: 30px; font-weight: 700; }
+      .verb-hint { font-size: 22px; fill: #59636E; }
+    </style>
+  </defs>
+  <rect width="1600" height="760" fill="#FFFFFF"/>
+  <text x="800" y="80" text-anchor="middle" class="title">Three places your work lives</text>
+
+  <!-- Box 1 -->
+  <rect x="60" y="170" width="360" height="260" rx="24" fill="#FFF8E7" stroke="#B88A00" stroke-width="3"/>
+  <text x="240" y="250" text-anchor="middle" class="box-title">WORKING FILES</text>
+  <text x="240" y="310" text-anchor="middle" class="box-body">What you and the</text>
+  <text x="240" y="346" text-anchor="middle" class="box-body">AI agent edit</text>
+  <text x="240" y="382" text-anchor="middle" class="box-body">right now</text>
+
+  <!-- Box 2 -->
+  <rect x="620" y="170" width="360" height="260" rx="24" fill="#EEF4FF" stroke="#2F5FD0" stroke-width="3"/>
+  <text x="800" y="250" text-anchor="middle" class="box-title">LOCAL HISTORY</text>
+  <text x="800" y="310" text-anchor="middle" class="box-body">Checkpoints</text>
+  <text x="800" y="346" text-anchor="middle" class="box-body">on your computer</text>
+
+  <!-- Box 3 -->
+  <rect x="1180" y="170" width="360" height="260" rx="24" fill="#EAF7EE" stroke="#1F7A3D" stroke-width="3"/>
+  <text x="1360" y="250" text-anchor="middle" class="box-title">GITHUB</text>
+  <text x="1360" y="310" text-anchor="middle" class="box-body">The shared copy</text>
+  <text x="1360" y="346" text-anchor="middle" class="box-body">online</text>
+
+  <!-- commit -->
+  <line x1="436" y1="300" x2="604" y2="300" stroke="#1F2328" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="520" y="276" text-anchor="middle" class="verb">commit</text>
+
+  <!-- push -->
+  <line x1="996" y1="300" x2="1164" y2="300" stroke="#1F2328" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="1080" y="276" text-anchor="middle" class="verb">push</text>
+
+  <!-- pull -->
+  <path d="M1360,446 C1360,600 240,600 240,448" fill="none" stroke="#1F2328" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="800" y="616" text-anchor="middle" class="verb">pull</text>
+  <text x="800" y="652" text-anchor="middle" class="verb-hint">Get the latest shared version and blend it into yours</text>
+
+  <text x="800" y="720" text-anchor="middle" class="verb-hint">"I committed but it's not on GitHub" means it reached local history and was never pushed.</text>
+</svg>
