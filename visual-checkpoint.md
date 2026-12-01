@@ -23,8 +23,11 @@ What it should do:
 3. Take full-page screenshots of the same pages in both versions, at a desktop width
    (1280px) and a phone width (390px). Start with the home page and any page the pull
    request touches.
-4. Compare the screenshots pixel by pixel and find every region that changed.
-   Ignore differences smaller than a few pixels.
+4. Find every region that changed. Compare page elements (headings, buttons, images,
+   text blocks) between the two versions rather than raw pixels, so an element that
+   only moved because something above it grew or shrank isn't flagged. Box only what
+   was added, removed or actually looks different, and ignore differences smaller
+   than a few pixels.
 5. Build one HTML page I can open in my browser:
    - Before on the left, after on the right, at the same size.
    - A numbered box around each changed region, in the same place on both sides.
@@ -51,5 +54,5 @@ Then open the page, look at every box and ask yourself the same question as with
 ## When it gets noisy
 
 - **Moving things show up as changes.** Animations, carousels, today's date or random images change between screenshots. Ask your agent to pause animations and freeze dates while it takes them.
-- **One change can push everything below it down.** If a box covers most of the page, the real change is usually at the top of that box. Look there first.
+- **One change can push everything below it down.** The prompt asks the agent to compare page elements so moved content isn't flagged. If you still see a box covering most of the page, the real change is usually at the top of that box. Look there first, and ask the agent to tighten the comparison.
 - **Nothing found doesn't mean nothing changed.** Check the diff for files that don't render.
