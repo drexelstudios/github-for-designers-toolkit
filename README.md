@@ -11,6 +11,7 @@ Everything from the IxDF Master Class "GitHub for Designers: How to Review What 
 | [Your first loop](first-loop.md) | You want to practice the habit loop once on a project where nothing can break. Start here. |
 | [Cheat sheet](cheat-sheet.md) | You need the vocabulary, the habit loop or the five commands on one page. |
 | [Guardrail setup checklist](guardrail-setup-checklist.md) | You're starting a real project and want main protected and secrets kept out. |
+| [Visual checkpoint](visual-checkpoint.md) | You want to see a pull request's changes on the page, boxed and labeled, before you merge. |
 | [Agent Git rules](CLAUDE-git-rules.md) | You want your AI agent to know what it always does, asks first and never does. |
 | [Three places diagram](images/three-places.png) | You want the mental model on a wall or a slide. An [SVG version](images/three-places.svg) is included. |
 
