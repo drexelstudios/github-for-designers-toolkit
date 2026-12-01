@@ -55,22 +55,11 @@ Then open the page, look at every box and ask yourself the same question as with
 
 The canvas is also a quick way to remember a change later. Six months from now, a before and after tells you what a merge was about faster than the diff or the commit message.
 
-The pull request is the best place to keep it. That's where the title, the description and your review already live, and every merge on main links back to its pull request.
-
 Ask your agent once:
 
-> "From now on, when you run the visual checkpoint, also save a PNG of the canvas and draft a short pull request comment that lists each change and whether it was asked."
+> "From now on, keep every visual checkpoint page in visual-checkpoints/, named with the pull request number and title, and never delete old ones."
 
-Then, before you merge:
-
-1. Open the pull request on GitHub and paste the drafted comment.
-2. Drag the PNG into the comment box. GitHub uploads it and adds it to the comment.
-3. Post the comment, then merge.
-
-Two things to keep in mind:
-
-- **Public repos show everything.** If the repository is public, anyone can see the screenshots. Check them for private content before you post.
-- **Keep the screenshots out of the code.** Leave visual-checkpoints/ in .gitignore. The comment is the record, so the repository doesn't grow with every image.
+The folder stays on your computer and out of the repository, so your history builds up without making the project heavier. Open the folder whenever you need to remember what a change looked like.
 
 ## When it gets noisy
 
