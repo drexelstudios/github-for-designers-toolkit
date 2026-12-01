@@ -1,6 +1,8 @@
 # GitHub for Designers: Toolkit
 
-Everything from the IxDF Master Class "GitHub for Designers: How to Review What Your AI Agent Builds" by Rafael Hernandez, ready to use on your own projects.
+Everything from the IxDF Master Class "GitHub for Designers: What You Need to Know to Work with AI" by Rafael Hernandez, ready to use on your own projects.
+
+**[Download everything as a zip](GitHub_for_Designers_Toolkit.zip)** or browse the files below.
 
 ![Three places your work lives: working files, local history and GitHub, connected by commit, push and pull](images/three-places.png)
 
