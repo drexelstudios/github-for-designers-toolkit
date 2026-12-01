@@ -72,6 +72,12 @@ Then in step 7, read the diff slowly. Count how many lines changed. Did the agen
 
 ---
 
+## Practice reading a real diff
+
+Want to see what an unrequested change looks like before it happens to you? Open [Checkpoint Café](https://github.com/drexelstudios/checkpoint-cafe), the demo repository from the class, and go to pull request #1, "Change menu button to green." Read the **Files changed** tab and find the change nobody asked for. It's left open on purpose, so you can look but not merge.
+
+---
+
 ## If something goes wrong
 
 - **"Push rejected" or "protected branch":** the agent tried to push to main. That's Guardrail 1 working. Ask it to push to a branch instead.
