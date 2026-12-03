@@ -10,14 +10,14 @@ Everything from the IxDF Master Class "GitHub for Designers: What You Need to Kn
 
 | File | Use it when |
 |---|---|
-| [Your first loop](first-loop.md) | You want to practice the habit loop once on a project where nothing can break. Start here. |
-| [Cheat sheet](cheat-sheet.md) | You need the vocabulary, the habit loop or the five commands on one page. |
+| [Your first loop](first-loop.md) | You want to practice the workflow once on a project where nothing can break. Start here. |
+| [Cheat sheet](cheat-sheet.md) | You need the vocabulary, the workflow or the five commands on one page. |
 | [Guardrail setup checklist](guardrail-setup-checklist.md) | You're starting a real project and want main protected and secrets kept out. |
 | [Visual checkpoint](visual-checkpoint.md) | You want to see a pull request's changes on the page, boxed and labeled, before you merge. |
 | [Agent Git rules](CLAUDE-git-rules.md) | You want your AI agent to know what it always does, asks first and never does. |
 | [Three places diagram](images/three-places.png) | You want the mental model on a wall or a slide. An [SVG version](images/three-places.svg) is included. |
 
-## The habit loop
+## A typical workflow
 
 **pull → branch → let the agent work → commit each change → push → open PR → read the diff → merge**
 

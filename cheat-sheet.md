@@ -24,7 +24,7 @@ Almost every confusing moment is a question about which of the three places some
 
 ---
 
-## The habit loop
+## A typical workflow
 
 Practice it once with [Your first loop](first-loop.md).
 

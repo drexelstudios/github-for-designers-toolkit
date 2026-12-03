@@ -1,6 +1,6 @@
 # Your first loop
 
-Run the habit loop once, start to finish, on a practice project where nothing can break. About twenty minutes.
+Run the workflow once, start to finish, on a practice project where nothing can break. About twenty minutes.
 
 From the IxDF Master Class "GitHub for Designers" by Rafael Hernandez.
 
@@ -34,7 +34,7 @@ Starting from the latest shared version makes merge conflicts rarer.
 Your save slot for this change. Main stays untouched.
 
 ### 3. Let the agent work
-> "Add one line under the title in the README: This is my practice repo for the habit loop."
+> "Add one line under the title in the README: This is my practice repo for the workflow."
 
 ### 4. Commit
 > "Show me what changed, then make a checkpoint with a message about the new line."
