@@ -13,14 +13,22 @@ From the IxDF Master Class "GitHub for Designers" by Rafael Hernandez.
 **Why:** so no agent (and no rushed human) can push directly to main. Every change arrives as a pull request you review and approve.
 
 - [ ] Open your repository on github.com
-- [ ] Go to Settings, then find Branches (or Rules / Rulesets, depending on your interface version)
-- [ ] Add a protection rule for the `main` branch
+- [ ] Go to Settings, then Rules, then Rulesets, and choose New ruleset, then New branch ruleset. (The older route also works: Settings, then Branches, then Add branch protection rule.)
+- [ ] Give the ruleset a name and set Enforcement status to Active
+- [ ] Under Target branches, add your default branch (`main`)
 - [ ] Enable "Require a pull request before merging"
 - [ ] Optional: if a teammate reviews your work, also require 1 approval. Working solo, leave the approval count at 0, because GitHub won't let you approve your own pull request.
 - [ ] Make sure the rule applies to you too. Your agent works with your account, and you own the repository, so an exception for admins is an exception for the agent. In a classic branch rule, tick "Do not allow bypassing the above settings." In a ruleset, leave the bypass list empty.
 - [ ] Save
 
-**Availability note:** branch protection is free for public repositories. For private repositories it needs a paid plan such as GitHub Pro. On the free plan you can still set the rule, but GitHub won't enforce it, so the test below is how you find out.
+**Availability note (public or private, free or paid):**
+
+| Your repository | Free plan | Paid plan |
+|---|---|---|
+| Public | Works | Works |
+| Private | Not enforced | Works (GitHub Pro for a personal account, GitHub Team for an organization) |
+
+On a free plan with a private repository you can still create the rule, but GitHub won't enforce it. The test below is how you find out which case you're in.
 
 **Test it:** ask your agent to push a trivial change directly to main. It should fail. That failure is the guardrail working.
 
@@ -65,7 +73,7 @@ build/
 - [ ] Locate Secret scanning
 - [ ] Enable Push protection
 
-**Availability note:** this feature is free for public repositories. For private repositories, availability depends on your GitHub plan. Check your repository's Code security settings to confirm what your plan includes.
+**Availability note:** push protection is free for public repositories. For private repositories owned by an organization it needs GitHub Secret Protection, a paid add-on. If you don't see the option, your .gitignore is doing the work alone, which is one more reason to set it up first.
 
 ---
 
