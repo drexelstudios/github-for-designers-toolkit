@@ -79,3 +79,9 @@ You don't need to memorize commands. Describe what you want:
 - "Make a checkpoint of this with a message about the header change."
 - "Start a new branch for the pricing layout experiment."
 - "What changed since my last commit?"
+
+## When something breaks: three sentences to say
+
+1. "Show me what changed since my last checkpoint." Look before you undo anything.
+2. "Discard everything since my last checkpoint." This one is destructive, so your ask-first rules make the agent confirm first.
+3. "Take me back to yesterday's checkpoint, on a new branch." You revisit an older save without losing today's work.
